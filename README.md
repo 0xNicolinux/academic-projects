@@ -1,50 +1,52 @@
 # Gerador de Nomes para Personagens
 
-Um gerador simples de personagens de RPG feito em Python. A cada execução, o programa sorteia um nome, uma classe, uma raça e valores aleatórios para os atributos do personagem. Ao final, o programa também identifica qual é o maior atributo do personagem.
+Aplicação de terminal em **Python** que cria personagens aleatórios para RPG. A cada execução, combina um nome, uma classe, uma raça e atributos numéricos, apresentando a ficha gerada ao usuário.
 
 ## Funcionalidades
 
-* Sorteio de nomes de personagens
-* Sorteio de classes de RPG
-* Sorteio de raças fantásticas
-* Geração de sete atributos com valores aleatórios de 1 a 20:
+- Sorteio de nomes a partir de uma lista predefinida.
+- Seleção aleatória de classes e raças de fantasia.
+- Geração de sete atributos com valores entre 1 e 20:
+  - Força
+  - Percepção
+  - Resistência
+  - Carisma
+  - Inteligência
+  - Agilidade
+  - Sorte
+- Identificação e exibição do maior atributo da ficha.
 
-  * Força
-  * Percepção
-  * Resistência
-  * Carisma
-  * Inteligência
-  * Agilidade
-  * Sorte
-* Exibição dos atributos no terminal
-* Identificação do maior atributo e seu respectivo valor
+As listas de nomes, classes e raças estão definidas no próprio código. Os resultados podem se repetir entre execuções, pois cada personagem é gerado por sorteio independente.
 
-## Requisitos
+## Tecnologias e requisitos
 
-* Python 3.8 ou superior
-* Nenhuma biblioteca externa
+- Python 3.8 ou superior.
+- Biblioteca padrão `random`; não há dependências externas.
 
-O projeto utiliza apenas a biblioteca padrão `random` do Python.
+## Executar
 
-## Como executar
+Clone o repositório:
 
-1. Clone ou baixe este repositório.
-2. Abra o terminal na pasta do projeto.
-3. Execute:
+~~~bash
+git clone https://github.com/0xNicolinux/Gerador-de-nomes-para-personagens.git
+cd Gerador-de-nomes-para-personagens
+~~~
 
-```bash
+Execute:
+
+~~~bash
 python3 main.py
-```
+~~~
 
-No Windows, também é possível usar:
+No Windows, também é possível utilizar:
 
-```bash
+~~~powershell
 python main.py
-```
+~~~
 
 ## Exemplo de saída
 
-```text
+~~~text
 ======================================
        GERADOR DE PERSONAGENS
 ======================================
@@ -66,34 +68,29 @@ Sorte: 6
 O maior atributo é Agilidade com 18 pontos!
 
 Boa aventura!
-```
+~~~
 
-Os resultados são gerados aleatoriamente, portanto cada execução pode produzir um personagem diferente.
+A saída acima é ilustrativa; nome, classe, raça e valores mudam de acordo com os sorteios.
 
-## Estrutura do projeto
+## Organização do código
 
-```text
+~~~text
 .
-├── main.py      # Código principal do gerador
-├── README.md    # Documentação do projeto
-└── .gitignore   # Arquivos ignorados pelo Git
-```
+├── main.py
+├── README.md
+└── .gitignore
+~~~
+
+O arquivo `main.py` contém as listas de opções, a função de geração da ficha (`generate_character()`), a identificação do maior atributo (`max_attribute()`) e o fluxo de apresentação (`main()`).
 
 ## Conceitos praticados
 
-Este projeto foi desenvolvido como exercício de aprendizado em Python e utiliza conceitos como:
-
-* Variáveis e listas
-* Dicionários
-* Laços `for`
-* Condicionais `if`
-* Funções
-* Retorno de múltiplos valores
-* Métodos de dicionários, como `.items()`
-* Formatação de strings com f-strings
-* Geração de números aleatórios
-* Organização do código em funções
+- Variáveis, listas e dicionários.
+- Laços de repetição e condicionais.
+- Funções e valores de retorno.
+- Geração de valores aleatórios.
+- Iteração sobre dicionários e formatação com f-strings.
 
 ## Licença
 
-Este projeto é livre para estudo, uso e modificação.
+Não há um arquivo de licença identificado na estrutura consultada. Consulte o responsável pelo projeto antes de reutilizar ou redistribuir o código.
