@@ -2,38 +2,43 @@
 
 **Generate your project. Start building.**
 
-ForgeKit is a simple command-line tool for quickly creating the initial structure of a project. Choose a name, select a language, and let ForgeKit set up the basics so you can start building.
+ForgeKit is a Python command-line utility that creates a starter directory structure for small programming projects. It guides the user through a project name and language selection, then generates an initial source file and a README from the project's templates.
 
-## Supported Languages
+## Supported languages
 
-* C
-* C++
-* Python
-* Java
-
-Depending on the selected language, ForgeKit creates the initial source directory and files. For C and C++ projects, an `include` directory is also created.
+- C
+- C++
+- Python
+- Java
 
 ## Features
 
-* Create a project directory
-* Generate an initial project structure
-* Add starter source files from templates
-* Generate a README for the new project
-* Optionally initialize a Git repository
+- Creates the project directory.
+- Generates a `src/` directory and a language-specific starter source file.
+- Adds an `include/` directory for C and C++ projects.
+- Copies a README template into the generated project.
+- Can optionally initialize a Git repository using `git init`.
 
-## Usage
+ForgeKit creates a starting structure; it does not generate a complete application, build system, or language toolchain configuration.
 
-Clone the repository and run the script:
+## Requirements
 
-```bash
+- Python 3
+- Git, only when choosing the Git initialization option.
+
+## Run ForgeKit
+
+Clone the repository and execute the entry point:
+
+~~~bash
 git clone https://github.com/0xNicolinux/ForgeKit.git
 cd ForgeKit
 python src/main.py
-```
+~~~
 
-Then follow the prompts:
+Follow the interactive prompts:
 
-```text
+~~~text
 Project name: my-project
 
 1 - C
@@ -43,34 +48,47 @@ Project name: my-project
 
 Enter the number of the desired option:
 Initialize Git repository? (y/n):
-```
+~~~
 
-## Project Structure
+## Generated structure
 
-A generated project will follow a structure similar to this:
+A Python project, for example, starts with:
 
-```text
+~~~text
 my-project/
 ├── src/
 │   └── main.py
 └── README.md
-```
+~~~
 
-C and C++ projects also include:
+C and C++ projects also include an `include/` directory:
 
-```text
+~~~text
 my-project/
 ├── include/
 ├── src/
-│   └── main.cpp
+│   └── main.c
 └── README.md
-```
+~~~
 
-## Requirements
+The generated source filename depends on the selected language.
 
-* Python 3
-* Git *(optional, if you want ForgeKit to initialize repositories)*
+## Project structure
+
+~~~text
+ForgeKit/
+├── src/
+│   ├── main.py
+│   └── templates/
+│       ├── main.c
+│       ├── main.cpp
+│       ├── main.py
+│       ├── main.java
+│       └── README.md
+├── README.md
+└── LICENSE
+~~~
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+ForgeKit is licensed under the [MIT License](./LICENSE).
