@@ -1,93 +1,67 @@
 # nStats
 
-**nStats** é um monitor de recursos do sistema desenvolvido em Python para acompanhar, diretamente pelo terminal, o uso de **CPU, memória RAM e disco** em sistemas Linux.
+Monitor de recursos do sistema para Linux, executado diretamente no terminal e desenvolvido em Python. O nStats acompanha informações de CPU, memória RAM e armazenamento, apresentando os dados em uma interface textual que é atualizada continuamente.
 
-O projeto foi desenvolvido para Linux, sistema utilizado durante seu desenvolvimento, com foco em simplicidade, baixo consumo de recursos e visualização rápida das principais informações do sistema.
+## Recursos
 
-## 📊 Recursos
+### Processador (CPU)
 
-Atualmente, o nStats apresenta:
-
-### CPU
-
-* Uso da CPU em porcentagem
-* Frequência de cada CPU lógica
-* Quantidade de núcleos físicos
-* Quantidade de núcleos lógicos
+- Percentual de utilização da CPU.
+- Frequência atual de cada CPU lógica, quando disponibilizada pelo sistema.
+- Quantidade de núcleos físicos.
+- Quantidade de núcleos lógicos.
 
 ### Memória RAM
 
-* Uso da RAM em porcentagem
-* Quantidade de RAM utilizada
-* Quantidade de RAM disponível
+- Percentual de utilização.
+- Memória utilizada.
+- Memória disponível.
 
-### Disco
+### Armazenamento
 
-* Uso do disco em porcentagem
-* Espaço utilizado
-* Espaço livre
-* Espaço total
+- Percentual de utilização da partição raiz (`/`).
+- Espaço utilizado, livre e total.
 
-### Atualização automática
+## Tecnologias
 
-As informações do sistema são atualizadas automaticamente a cada 2 segundos enquanto o programa está em execução.
+- **Python 3**
+- **psutil** — coleta de métricas do sistema.
+- **subprocess** — limpeza da tela do terminal.
 
-## 🛠️ Tecnologias
+## Requisitos e compatibilidade
 
-O projeto utiliza:
+- Distribuição Linux.
+- Python 3.
+- pip.
 
-* Python 3
-* [psutil](https://pypi.org/project/psutil/)
-* `subprocess` — biblioteca padrão do Python
+O script utiliza o comando `clear` para redesenhar a tela e consulta a partição raiz do sistema. A implementação está direcionada a ambientes Linux.
 
-## 🐧 Compatibilidade
+## Instalação
 
-Atualmente, o **nStats é desenvolvido e testado em Linux**.
+Clone o repositório e acesse a pasta:
 
-> O suporte para outros sistemas operacionais poderá ser considerado futuramente.
-
-## 📋 Requisitos
-
-Para executar o nStats, você precisa ter:
-
-* Uma distribuição Linux
-* Python 3
-* `pip`
-
-## 📦 Instalação
-
-Clone o repositório:
-
-```bash
-git clone https://github.com/Nicolinux-dev/nStats.git
+~~~bash
+git clone https://github.com/0xNicolinux/nStats.git
 cd nStats
-```
+~~~
 
 Instale as dependências:
 
-```bash
+~~~bash
 pip install -r requirements.txt
-```
+~~~
 
-## ▶️ Executando
+## Execução
 
-Execute o programa com:
-
-```bash
+~~~bash
 python3 src/main.py
-```
+~~~
 
-Após iniciar, o nStats exibirá as informações de CPU, RAM e disco no terminal e continuará atualizando os dados automaticamente.
+O programa permanece em execução e atualiza as informações continuamente. Para encerrá-lo, pressione `Ctrl + C`.
 
-Para interromper o programa, pressione:
+## Exemplo de saída
 
-```text
-Ctrl + C
-```
-
-## 🖥️ Exemplo
-
-```text
+~~~text
 ╔═════════════════════════════╗
 ║       Nicolinux-nStats      ║
 ║     Monitor de Recursos     ║
@@ -108,20 +82,20 @@ Espaço usado: 9.9 GB
 Espaço livre: 19.8 GB
 Espaço total: 31.3 GB
 ------------------------------
-```
+~~~
 
-> Os valores apresentados acima são apenas um exemplo e variam de acordo com o sistema.
+Os números acima são ilustrativos. Os resultados reais dependem do hardware, do sistema operacional e da carga de trabalho.
 
-## 📁 Estrutura do projeto
+## Estrutura
 
-```text
+~~~text
 nStats/
 ├── README.md
 ├── requirements.txt
 └── src/
     └── main.py
-```
+~~~
 
-Desenvolvido por **Nicolinux** 🐧
+## Escopo
 
-[GitHub — Nicolinux-dev/nStats](https://github.com/Nicolinux-dev/nStats)
+O nStats é um utilitário de terminal enxuto para observar métricas básicas do sistema. No momento, a coleta de armazenamento considera a partição raiz e a interface foi implementada para Linux.
