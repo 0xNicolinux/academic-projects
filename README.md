@@ -1,36 +1,34 @@
-# 🎓 Academic Projects
+# Academic Projects
 
-> Uma coleção de projetos, desafios e exercícios desenvolvidos ao longo da minha jornada acadêmica.
+Repositório de projetos acadêmicos, exercícios e desafios desenvolvidos durante meus estudos em programação. A coleção reúne implementações em C, Java e Python, com foco na prática de lógica, estruturas de controle, manipulação de dados e resolução de problemas.
 
-Este repositório reúne projetos desenvolvidos durante minha graduação e estudos na área de tecnologia. Aqui estão exercícios, desafios e pequenas aplicações que representam diferentes momentos do meu aprendizado e da minha evolução como desenvolvedor.
+## Projetos
 
-A ideia não é apenas guardar códigos finalizados, mas também registrar o processo: aprender algo novo, errar, refazer e descobrir maneiras melhores de resolver problemas.
+| Projeto | Linguagem | O que aborda |
+|---|---|---|
+| [Calculadora](./Calculadora%20C/) | C | Operações matemáticas básicas. |
+| [Calculadora](./Calculadora%20Java/) | Java | Implementação de uma calculadora em Java. |
+| [CRUD](./CRUD%20C/) | C | Operações de criação, consulta, atualização e remoção de dados. |
+| [Batalha Naval](./Desafio%20Batalha%20Naval%20-%20Faculdade/) | C | Desafio de lógica inspirado no jogo Batalha Naval. |
+| [Cadastro de Cartas](./Desafio%20Cadastro%20de%20Cartas%20-%20Faculdade/) | C | Cadastro e manipulação de informações de cartas. |
+| [Xadrez](./Desafio%20Xadrez%20-%20Faculdade/) | C | Lógica de movimentação em um tabuleiro de xadrez. |
+| [Gerador de CPF](./Gerador%20de%20CPF%20C/) | C | Exercício de lógica relacionado à geração de números de CPF. |
+| [Jogo WAR](./Jogo%20WAR%20C/) | C | Implementação acadêmica inspirada no jogo de estratégia WAR. |
+| [Lembrete de Hidratação](./Lembrete%20de%20hidratação%20Python/) | Python | Aplicação simples para lembrar o usuário de beber água. |
+| [Sistema de Inventário](./Sistema%20de%20inventario%20C/) | C | Organização e gerenciamento de itens. |
 
-## 📂 Projetos
+## Tecnologias
 
-| Projeto                   | Linguagem | Descrição                                                                    |
-| ------------------------- | --------- | ---------------------------------------------------------------------------- |
-| 🧮 Calculadora            | C         | Projeto simples para praticar lógica de programação e operações matemáticas. |
-| 🧮 Calculadora            | Java      | Uma versão da calculadora desenvolvida em Java.                              |
-| 📋 CRUD                   | C         | Projeto focado nos conceitos de Create, Read, Update e Delete.               |
-| 🚢 Batalha Naval          | C         | Desafio de programação inspirado no clássico jogo Batalha Naval.             |
-| 🃏 Cadastro de Cartas     | C         | Desafio envolvendo cadastro e manipulação de dados.                          |
-| ♟️ Xadrez                 | C         | Desafio focado em lógica e movimentação no tabuleiro.                        |
-| 🪪 Gerador de CPF         | C         | Projeto para praticar lógica e geração de dados.                             |
-| ⚔️ Jogo WAR               | C         | Implementação inspirada no jogo de estratégia WAR.                           |
-| 💧 Lembrete de Hidratação | Python    | Pequena aplicação para auxiliar na criação do hábito de beber água.          |
-| 📦 Sistema de Inventário  | C         | Projeto para gerenciamento e organização de itens.                           |
+- **C** — lógica de programação, estruturas de dados e exercícios de implementação.
+- **Java** — implementação de aplicações introdutórias.
+- **Python** — automação e pequenos programas.
 
-## 🛠️ Tecnologias
+## Contexto
 
-Ao longo dos projetos deste repositório, utilizo diferentes linguagens e ferramentas conforme os desafios exigem:
+Este repositório funciona como um histórico prático de estudos. Os projetos têm escopos e níveis de complexidade diferentes, pois foram desenvolvidos em momentos distintos da formação.
 
-* **C**
-* **Java**
-* **Python**
+Cada pasta contém o código correspondente ao exercício ou projeto. Consulte os arquivos de cada diretório para conhecer os detalhes específicos de implementação.
 
-## 🚧 Sobre este repositório
+## Objetivo
 
-Este é um repositório em constante construção. Alguns projetos são simples, outros mais completos — e isso é intencional.
-
-Eles representam diferentes etapas da minha jornada. Conforme continuo aprendendo, novos projetos serão adicionados e os antigos permanecerão aqui como um registro de onde comecei.
+Manter os trabalhos acadêmicos organizados e documentar a aplicação prática dos conceitos estudados em programação.
