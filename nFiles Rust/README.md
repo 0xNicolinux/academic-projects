@@ -16,10 +16,10 @@ A cross-platform command-line utility written in **Rust** that organizes files i
 
 ### Linux and macOS — installer
 
-The installer detects the operating system and CPU architecture, downloads the corresponding asset from the latest GitHub Release, and places the executable in `~/.local/bin` by default.
+The installer detects the operating system and CPU architecture, downloads the corresponding asset from the latest `nfiles-v*` GitHub Release, and places the executable in `~/.local/bin` by default.
 
 ~~~bash
-curl -fsSL https://raw.githubusercontent.com/0xNicolinux/nFiles/main/install.sh | sh
+curl -fsSL "https://raw.githubusercontent.com/0xNicolinux/academic-projects/main/nFiles%20Rust/install.sh" | sh
 ~~~
 
 Make sure `~/.local/bin` is included in your `PATH`. Then verify the installation:
@@ -32,7 +32,7 @@ The installer supports Linux and macOS on x86_64 and ARM64. Windows binaries are
 
 ### Manual installation from Releases
 
-1. Open the [GitHub Releases](https://github.com/0xNicolinux/nFiles/releases) page.
+1. Open the [GitHub Releases](https://github.com/0xNicolinux/academic-projects/releases) page.
 2. Download the archive matching your operating system and architecture.
 3. Extract it and place the executable in a directory available on your `PATH`.
 

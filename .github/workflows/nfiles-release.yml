@@ -1,9 +1,9 @@
-name: Release
+name: nFiles release
 
 on:
   push:
     tags:
-      - 'v*'
+      - 'nfiles-v*'
 
 jobs:
   build-release:
@@ -52,20 +52,21 @@ jobs:
       - name: Build release binary
         env:
           CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_LINKER: aarch64-linux-gnu-gcc
+        working-directory: nFiles Rust
         run: cargo build --release --target ${{ matrix.target }}
 
       - name: Package release asset (Unix)
         if: matrix.os != 'windows-latest'
         run: |
-          cd target/${{ matrix.target }}/release
-          tar -czvf ../../../${{ matrix.asset_name }} ${{ matrix.artifact_name }}
+          cd "nFiles Rust/target/${{ matrix.target }}/release"
+          tar -czvf ../../../../${{ matrix.asset_name }} ${{ matrix.artifact_name }}
 
       - name: Package release asset (Windows)
         if: matrix.os == 'windows-latest'
         shell: powershell
         run: |
-          cd target/${{ matrix.target }}/release
-          Compress-Archive -Path ${{ matrix.artifact_name }} -DestinationPath ../../../${{ matrix.asset_name }}
+          cd "nFiles Rust/target/${{ matrix.target }}/release"
+          Compress-Archive -Path ${{ matrix.artifact_name }} -DestinationPath ../../../../${{ matrix.asset_name }}
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
@@ -99,5 +100,5 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release create "${{ github.ref_name }}" release_assets/* \
-            --title "Release ${{ github.ref_name }}" \
+            --title "nFiles ${GITHUB_REF_NAME#nfiles-}" \
             --generate-notes

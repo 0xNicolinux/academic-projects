@@ -2,7 +2,8 @@
 set -eu
 
 # Configuration
-REPO="${REPO:-0xNicolinux/nFiles}"
+REPO="${REPO:-0xNicolinux/academic-projects}"
+TAG_PREFIX="nfiles-v"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 BINARY_NAME="file-organizer"
 
@@ -57,8 +58,8 @@ log_info "Detected target platform: ${TARGET}"
 # Get latest release tag if not specified
 if [ -z "${VERSION:-}" ]; then
     log_info "Fetching latest release version for ${REPO}..."
-    LATEST_URL="https://api.github.com/repos/${REPO}/releases/latest"
-    VERSION=$(curl -sSL "${LATEST_URL}" | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/')
+    LATEST_URL="https://api.github.com/repos/${REPO}/releases?per_page=100"
+    VERSION=$(curl -sSL "${LATEST_URL}" | grep -o '"tag_name": *"[^"]*"' | sed -E 's/.*"([^"]+)"$/\1/' | grep "^${TAG_PREFIX}" | head -n 1 || true)
 
     if [ -z "${VERSION}" ]; then
         log_error "Could not determine latest release version from ${LATEST_URL}."
