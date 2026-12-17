@@ -34,8 +34,8 @@ A senha gerada é exibida no terminal. O comprimento de 16 caracteres está defi
 Clone o repositório:
 
 ~~~bash
-git clone https://github.com/0xNicolinux/nKey.git
-cd nKey
+git clone https://github.com/0xNicolinux/academic-projects.git
+cd "academic-projects/nKey C#"
 ~~~
 
 Execute o projeto:

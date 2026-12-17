@@ -41,8 +41,8 @@ O script utiliza o comando `clear` para redesenhar a tela e consulta a partiçã
 Clone o repositório e acesse a pasta:
 
 ~~~bash
-git clone https://github.com/0xNicolinux/nStats.git
-cd nStats
+git clone https://github.com/0xNicolinux/academic-projects.git
+cd "academic-projects/nStats Python"
 ~~~
 
 Instale as dependências:

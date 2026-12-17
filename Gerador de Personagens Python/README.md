@@ -28,8 +28,8 @@ As listas de nomes, classes e raças estão definidas no próprio código. Os re
 Clone o repositório:
 
 ~~~bash
-git clone https://github.com/0xNicolinux/Gerador-de-nomes-para-personagens.git
-cd Gerador-de-nomes-para-personagens
+git clone https://github.com/0xNicolinux/academic-projects.git
+cd "academic-projects/Gerador de Personagens Python"
 ~~~
 
 Execute:
