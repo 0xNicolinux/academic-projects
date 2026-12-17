@@ -24,6 +24,16 @@ Repositório de projetos acadêmicos, exercícios e desafios desenvolvidos duran
 | [physics-lib](./physics-lib%20C++/) | C++ | Biblioteca com funções básicas de física para estudantes. |
 | [Sistema de Inventário](./Sistema%20de%20inventario%20C/) | C | Organização e gerenciamento de itens. |
 
+## Instalar o nFiles
+
+No Linux ou macOS:
+
+```sh
+curl -fsSL "https://raw.githubusercontent.com/0xNicolinux/academic-projects/main/nFiles%20Rust/install.sh" | sh
+```
+
+Mais opções no [README do nFiles](./nFiles%20Rust/).
+
 ## Tecnologias
 
 - **C** — lógica de programação, estruturas de dados e exercícios de implementação.
