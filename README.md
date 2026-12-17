@@ -1,6 +1,6 @@
 # Academic Projects
 
-Repositório de projetos acadêmicos, exercícios e desafios desenvolvidos durante meus estudos em programação. A coleção reúne implementações em C, C++, C#, Java e Python, com foco na prática de lógica, estruturas de controle, manipulação de dados e resolução de problemas.
+Repositório de projetos acadêmicos, exercícios e desafios desenvolvidos durante meus estudos em programação. A coleção reúne implementações em C, C++, C#, Java, Python e Rust, com foco na prática de lógica, estruturas de controle, manipulação de dados e resolução de problemas.
 
 ## Projetos
 
@@ -12,11 +12,13 @@ Repositório de projetos acadêmicos, exercícios e desafios desenvolvidos duran
 | [Batalha Naval](./Desafio%20Batalha%20Naval%20-%20Faculdade/) | C | Desafio de lógica inspirado no jogo Batalha Naval. |
 | [Cadastro de Cartas](./Desafio%20Cadastro%20de%20Cartas%20-%20Faculdade/) | C | Cadastro e manipulação de informações de cartas. |
 | [Xadrez](./Desafio%20Xadrez%20-%20Faculdade/) | C | Lógica de movimentação em um tabuleiro de xadrez. |
+| [ForgeKit](./ForgeKit%20Python/) | Python | Gerador da estrutura inicial de projetos em C, C++, Python e Java. |
 | [Gerador de CPF](./Gerador%20de%20CPF%20C/) | C | Exercício de lógica relacionado à geração de números de CPF. |
 | [Gerador de Personagens](./Gerador%20de%20Personagens%20Python/) | Python | Geração aleatória de personagens de RPG com nome, classe, raça e atributos. |
 | [Jogo WAR](./Jogo%20WAR%20C/) | C | Implementação acadêmica inspirada no jogo de estratégia WAR. |
 | [Lembrete de Hidratação](./Lembrete%20de%20hidratação%20Python/) | Python | Aplicação simples para lembrar o usuário de beber água. |
 | [nBank](./nBank%20Java/) | Java | Sistema bancário simples. |
+| [nFiles](./nFiles%20Rust/) | Rust | CLI que organiza arquivos em pastas de acordo com a extensão. |
 | [nKey](./nKey%20C%23/) | C# | Gerador de senhas aleatórias. |
 | [nStats](./nStats%20Python/) | Python | Monitor de CPU, RAM e disco pelo terminal, no Linux. |
 | [physics-lib](./physics-lib%20C++/) | C++ | Biblioteca com funções básicas de física para estudantes. |
@@ -29,6 +31,7 @@ Repositório de projetos acadêmicos, exercícios e desafios desenvolvidos duran
 - **C#** — aplicações de console.
 - **Java** — implementação de aplicações introdutórias.
 - **Python** — automação e pequenos programas.
+- **Rust** — ferramenta de linha de comando.
 
 ## Contexto
 

@@ -43,8 +43,8 @@ Release assets are produced for Linux x86_64 and ARM64, Windows x86_64, and macO
 Install Rust and Cargo, then run:
 
 ~~~bash
-git clone https://github.com/0xNicolinux/nFiles.git
-cd nFiles
+git clone https://github.com/0xNicolinux/academic-projects.git
+cd "academic-projects/nFiles Rust"
 cargo build --release
 ~~~
 

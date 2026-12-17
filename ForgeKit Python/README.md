@@ -31,8 +31,8 @@ ForgeKit creates a starting structure; it does not generate a complete applicati
 Clone the repository and execute the entry point:
 
 ~~~bash
-git clone https://github.com/0xNicolinux/ForgeKit.git
-cd ForgeKit
+git clone https://github.com/0xNicolinux/academic-projects.git
+cd "academic-projects/ForgeKit Python"
 python src/main.py
 ~~~
 
