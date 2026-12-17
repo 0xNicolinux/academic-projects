@@ -99,6 +99,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "${{ github.ref_name }}" release_assets/* \
-            --title "nFiles ${GITHUB_REF_NAME#nfiles-}" \
-            --generate-notes
+          # A release pode já existir (criada pela interface do GitHub junto com a tag).
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" release_assets/* --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" release_assets/* \
+              --title "nFiles ${GITHUB_REF_NAME#nfiles-}" \
+              --generate-notes
+          fi
